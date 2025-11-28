@@ -1,0 +1,14 @@
+p{
+ color:rgb(135, 72, 216);
+ font-size: x-large;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+background-color: lightskyblue;
+background-image:url(tung.jpg) ;
+
+}
+body {
+    max-width: 800px;
+    margin:auto;
+}
